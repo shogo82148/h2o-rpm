@@ -24,9 +24,9 @@
 Summary: H2O - The optimized HTTP/1, HTTP/2, HTTP/3 server
 Name: h2o
 Version: 2.3.0
-Release: 63%{?dist}
+Release: 64%{?dist}
 URL: https://h2o.examp1e.net/
-Source0: https://github.com/h2o/h2o/archive/0d22c901981c6adefebf483673eef64da968df3e.tar.gz
+Source0: https://github.com/h2o/h2o/archive/18a1f0f0d08eafc648af9373b088a364ed29e61b.tar.gz
 Source1: index.html
 Source2: h2o.logrotate
 Source3: h2o.tmpfiles
@@ -92,7 +92,7 @@ libh2o-devel package provides H2O header files and helpers which allow you to
 build your own software using H2O.
 
 %prep
-%setup -q -n h2o-0d22c901981c6adefebf483673eef64da968df3e
+%setup -q -n h2o-18a1f0f0d08eafc648af9373b088a364ed29e61b
 %patch -P 1 -p1
 %build
 
@@ -293,6 +293,9 @@ fi
 %{_includedir}/quicly
 
 %changelog
+
+* Wed Dec 02 2026 ICHINOSE Shogo <shogo82148@gmail.com> - 2.3.0-64
+- bump v2.3.0-18a1f0f0d08eafc648af9373b088a364ed29e61b
 
 * Sun Nov 01 2026 ICHINOSE Shogo <shogo82148@gmail.com> - 2.3.0-63
 - bump v2.3.0-0d22c901981c6adefebf483673eef64da968df3e
