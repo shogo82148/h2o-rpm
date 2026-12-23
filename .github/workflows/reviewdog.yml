@@ -16,7 +16,7 @@ jobs:
         with:
           persist-credentials: false
       - name: actionlint
-        uses: reviewdog/action-actionlint@v1.85.2
+        uses: reviewdog/action-actionlint@v1.85.3
 
   rpmlint:
     name: runner / rpmlint
