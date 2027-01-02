@@ -24,7 +24,7 @@
 Summary: H2O - The optimized HTTP/1, HTTP/2, HTTP/3 server
 Name: h2o
 Version: 2.3.0
-Release: 65%{?dist}
+Release: 66%{?dist}
 URL: https://h2o.examp1e.net/
 Source0: https://github.com/h2o/h2o/archive/52a347613224200d184b8272815bc5fa8cdd5878.tar.gz
 Source1: index.html
@@ -293,6 +293,9 @@ fi
 %{_includedir}/quicly
 
 %changelog
+
+* Sat Jan 02 2027 ICHINOSE Shogo <shogo82148@gmail.com> - 2.3.0-66
+- bump v2.3.0-52a347613224200d184b8272815bc5fa8cdd5878
 
 * Fri Dec 11 2026 ICHINOSE Shogo <shogo82148@gmail.com> - 2.3.0-65
 - bump v2.3.0-52a347613224200d184b8272815bc5fa8cdd5878
